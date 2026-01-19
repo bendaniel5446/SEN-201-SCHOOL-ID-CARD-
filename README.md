@@ -1,5 +1,10 @@
 # Student ID Card Management System
 
+NAME: BEN - DANIEL- CHIDERA SEGUN
+MATRIC NO : 24/14393
+DEPARTMENT : COMPUTER - SCIENCE
+
+
 ## Project Overview
 
 The **Student ID Card Management System** is a simple console-based Python application designed to **register students, generate student ID cards, and verify student IDs**. This project demonstrates a full implementation of a real-life system while following proper **Software Development Life Cycle (SDLC)** practices.
@@ -128,7 +133,7 @@ git commit -m "Initial commit - Student ID Card Management System"
 2. Link your GitHub repository:
 
 ```bash
-git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+git remote add origin https://github.com/bendaniel5446/SEN-201-SCHOOL-ID-CARD-.git
 git branch -M main
 git push -u origin main
 ```
